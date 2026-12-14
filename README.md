@@ -19,6 +19,6 @@
 ![](https://github-contributor-stats.vercel.app/api?username=AbhishekBhattrai&limit=5&theme=transparent&combine_all_yearly_contributions=true)
 
 ---
-![Profile views](https://komarev.com)
+![Profile Views](https://komarev.com/ghpvc/?username=AbhishekBhattrai&label=PROFILE+VIEWS&color=0e75b6&style=flat-square)
 
 
