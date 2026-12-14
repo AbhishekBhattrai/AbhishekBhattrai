@@ -16,8 +16,8 @@ Final-year **Computer Engineering** student at **IOE, Thapathali Campus** focuse
 ### AI/ML, Frontend & DevOps Tools
 [![Tools & Frameworks](https://skillicons.dev/icons?i=react,docker,git,github,linux,vscode&perline=6)](https://skillicons.dev)
 
-* **Data & Cloud DB:** ETL & data cleaning pipelines, Serverless PostgreSQL via **Neon** (branching, pooling, schema design)[cite: 2].
-* **AI/ML Tooling:** **OpenAI Whisper**, **librosa**, **Sentence-BERT (SBERT)**, audio/text preprocessing, and dataset validation[cite: 2].
+* **Data & Cloud DB:** ETL & data cleaning pipelines, Serverless PostgreSQL via **Neon** (branching, pooling, schema design)
+* **AI/ML Tooling:** **OpenAI Whisper**, **librosa**, **Sentence-BERT (SBERT)**, audio/text preprocessing, and dataset validation
 
 ---
 
@@ -40,14 +40,14 @@ Final-year **Computer Engineering** student at **IOE, Thapathali Campus** focuse
 
 ## 🚀 Featured Projects
 
-* **AI Interview Coach** — Full-stack voice interview practice platform using **FastAPI**, **React**, **Neon PostgreSQL**, **OpenAI Whisper**, **librosa**, and **SBERT** for transcription, speech pace/pause analysis, and semantic answer scoring[cite: 2].
-* **IBANK** — Relational banking database system with SQL constraints and validation for deposits, withdrawals, and loans[cite: 2].
-* **ML Data Preparation** — Cleaning, validation, and edge-case documentation for computer vision and sentiment analysis datasets[cite: 2].
+* **AI Interview Coach** — Full-stack voice interview practice platform using **FastAPI**, **React**, **Neon PostgreSQL**, **OpenAI Whisper**, **librosa**, and **SBERT** for transcription, speech pace/pause analysis, and semantic answer scoring.
+* **IBANK** — Relational banking database system with SQL constraints and validation for deposits, withdrawals, and loans.
+* **ML Data Preparation** — Cleaning, validation, and edge-case documentation for computer vision and sentiment analysis datasets.
 
 ---
 
 ## 🎓 Education & Languages
 
-* **B.E. in Computer Engineering** — IOE, Thapathali Campus *(2023–Present, GPA: 3.55)*[cite: 2]
-* **+2** — KMC, Bagbazar *(2021–2023, GPA: 3.61)*[cite: 2]
-* **Languages:** Nepali · English · Hindi[cite: 2]
+* **B.E. in Computer Engineering** — IOE, Thapathali Campus *(2023–Present, GPA: 3.55)*
+* **+2** — KMC, Bagbazar *(2021–2023, GPA: 3.61)*
+* **Languages:** Nepali · English · Hindi
