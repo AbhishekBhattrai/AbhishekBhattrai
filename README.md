@@ -1,4 +1,4 @@
-# Hi, I'm Abhishek Bhattarai 👋
+# Hi, I'm Abhishek Bhattarai 
 
 Final-year **Computer Engineering** student at **IOE, Thapathali Campus** focused on **Backend Development**, **Data Engineering**, and **Applied AI/ML**.
 
